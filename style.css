@@ -1,0 +1,120 @@
+:root {
+  --bg: #101017;
+  --panel: #1c1c27;
+  --lime: #a3e635;
+  --orange: #fdba74;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: Verdana, sans-serif;
+}
+
+.wallet {
+  max-width: 1000px;
+}
+
+.balance-card {
+  background-color: var(--lime);
+  color: #14210a;
+  border-radius: 28px;
+  padding: 32px;
+}
+
+.balance-value {
+  font-size: clamp(28px, 8vw, 44px);
+  font-weight: bold;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.panel,
+.transaction {
+  background-color: var(--panel);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.transaction {
+  overflow-wrap: anywhere;
+}
+
+.transaction-info {
+  flex: 100 1 220px;
+  min-width: 0;
+}
+
+.transaction-actions {
+  flex: 1 1 auto;
+}
+
+.transaction-amount {
+  white-space: nowrap;
+}
+
+.amount-income {
+  color: var(--lime);
+}
+
+.amount-expense {
+  color: var(--orange);
+}
+
+.btn {
+  border-radius: 22px;
+  min-height: 44px;
+}
+
+.btn-lime,
+.btn-lime:hover {
+  background-color: var(--lime);
+  color: #14210a;
+}
+
+.filter-btn {
+  border: 1px solid #55556b;
+}
+
+.filter-btn.active {
+  background-color: #fff;
+  color: var(--bg);
+}
+
+#message {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 400px;
+  z-index: 1000;
+}
+
+#message .alert {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.alert-success {
+  background-color: var(--lime);
+  color: #14210a;
+  border-color: var(--lime);
+}
+
+.alert-danger {
+  background-color: #f87171;
+  color: #2a0a0a;
+  border-color: #f87171;
+}
+
+.alert-secondary {
+  background-color: #e5e7eb;
+  color: #1f2937;
+  border-color: #e5e7eb;
+}
+
+@media (max-width: 575px) {
+  .balance-card {
+    padding: 24px;
+  }
+}
